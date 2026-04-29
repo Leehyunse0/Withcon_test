@@ -1,0 +1,108 @@
+.page {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: #0b1422;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  padding: 48px 24px 24px;
+  gap: 24px;
+}
+
+.glow {
+  position: absolute;
+  top: -10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(30, 120, 200, 0.45) 0%,
+    rgba(10, 60, 140, 0.2) 40%,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.heroTitle {
+  font-size: 96px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  background: linear-gradient(
+    180deg,
+    rgba(160, 210, 255, 0.55) 0%,
+    rgba(80, 150, 230, 0.2) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+  user-select: none;
+}
+
+.heroSubtitle {
+  font-size: 14px;
+  color: rgba(140, 200, 255, 0.7);
+  letter-spacing: 0.02em;
+}
+
+.uploadCard {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 32px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  backdrop-filter: blur(8px);
+}
+
+.uploadHint {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  line-height: 1.7;
+}
+
+.uploadButton {
+  background: #1c2535;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  transition: background 0.15s;
+}
+
+.uploadButton:hover {
+  background: #263246;
+}
+
+.carouselSection {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 8px;
+}
